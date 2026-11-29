@@ -1,0 +1,9 @@
+# Generated runtime data
+data/posts.json
+data/*.tmp
+
+# Rust build artifacts
+rust-fetch/target/
+
+# OS files
+.DS_Store
