@@ -15,7 +15,7 @@ use tokio::net::TcpListener;
 
 const POST_1_URL: &str = "https://jsonplaceholder.typicode.com/posts/1";
 const POST_2_URL: &str = "https://jsonplaceholder.typicode.com/posts/2";
-const DEFAULT_PORT: &str = "8082";
+const DEFAULT_PORT: &str = "8081";
 
 #[derive(Clone)]
 struct AppState {

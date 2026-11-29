@@ -6,7 +6,7 @@ A small hybrid application where a **Rust (Axum)** service concurrently fetches 
 
 ```text
 hybrid-assignment/
-├── rust-fetch/          # Rust Axum HTTP server on :8082 (GET /fetch)
+├── rust-fetch/          # Rust Axum HTTP server on :8081 (GET /fetch)
 ├── go-serve/            # Go net/http server on :8080 (GET /serve)
 └── data/
     └── posts.json       # Generated at runtime by rust-fetch
@@ -21,7 +21,7 @@ hybrid-assignment/
 
 Open two terminals in the `hybrid-assignment/` directory:
 
-### 1. Start the Rust Fetch Service (`:8082`)
+### 1. Start the Rust Fetch Service (`:8081`)
 
 ```bash
 cd rust-fetch
@@ -52,7 +52,7 @@ go run .
 
 2. **Fetch and persist posts concurrently via Rust:**
    ```bash
-   curl -i http://localhost:8082/fetch
+   curl -i http://localhost:8081/fetch
    ```
    Fetches `https://jsonplaceholder.typicode.com/posts/1` and `https://jsonplaceholder.typicode.com/posts/2` concurrently and writes the combined array to `data/posts.json`.
 
